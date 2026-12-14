@@ -59,3 +59,27 @@
 @media (min-width:1051px) and (min-height:650px) and (max-height:820px){
  .mast .brand img{width:37px;height:37px}.mast{min-height:54px}.mast .brand h1{font-size:1.55rem}.mast .brand .eyebrow{font-size:.59rem}.mast .brand .sub{font-size:8px}.footer-panel .eyebrow{display:none}.footer-panel p{font-size:.7rem}.hero-bottom{font-size:.7rem}.hero-top .eyebrow{font-size:.7rem}
 }
+
+
+/* V1.2 · restaura atmosfera espião/matrix e preserva a estrutura desktop */
+:root{--bg:#040b0f;--panel:#081118;--panel2:#0c1822;--ink:#e2f3ef;--muted:#87a79f;--gold:#d5bb7e;--cyan:#7ed9f3;--line:#214051;--shadow:0 16px 38px #000a;--matrix:#62f285}
+html,body{background:#040b0f}
+body{position:relative;background:radial-gradient(circle at 50% -10%,#10343f 0,transparent 35%),radial-gradient(circle at 88% 10%,#0e3323 0,transparent 28%),linear-gradient(135deg,#03080b 0%,#071017 45%,#02070a 100%)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.28;background:linear-gradient(180deg,#7cff9f08 0 40%,transparent 40% 100%),repeating-linear-gradient(0deg,transparent 0 2px,#87ffd30d 2px 3px),repeating-linear-gradient(90deg,transparent 0 42px,#6cf2a408 42px 43px);mix-blend-mode:screen}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 0,#64f5b91c,transparent 44%),radial-gradient(circle at 50% 100%,#66d4ff12,transparent 35%);opacity:.9}
+.mast{background:linear-gradient(120deg,#081219,#0b1c24 50%,#0b151a 100%);border-bottom:1px solid #3fd28840;box-shadow:0 8px 20px #0006}
+.mast:before{background:repeating-linear-gradient(90deg,transparent 0 46px,#72ffc208 46px 47px),linear-gradient(105deg,transparent 62%,#6effa414 63%,transparent 64%),linear-gradient(255deg,transparent 62%,#7de6ff12 63%,transparent 64%)}
+.brand img{filter:drop-shadow(0 0 10px #6cf2a466)}
+h1{text-shadow:0 0 18px #6affb544;color:#eefaf7}.sub{color:#8edeb4}.eyebrow{color:#6ef0a8}
+.ghost,.tiny,.primary,.profile,.panel,.week,.area{backdrop-filter:blur(4px)}
+.ghost,.tiny{background:linear-gradient(145deg,#112129,#0a161d);border-color:#2d5b5a}.primary{background:linear-gradient(115deg,#6f592f,#a8904b,#5d6d2e);border-color:#d8c481}
+.profile{background:linear-gradient(110deg,#0f1c24,#0b141a);border-color:#234253}.profile.active{background:linear-gradient(110deg,color-mix(in srgb,var(--c) 18%,#0f1a1d),#10202a);box-shadow:inset 0 -3px var(--c),0 0 22px color-mix(in srgb,var(--c) 15%,#62f28555)}
+.panel{background:linear-gradient(150deg,#0c151d,#081118 70%);border-color:#244251}
+.panel-head{background:linear-gradient(90deg,#11242c,#0b151b);border-bottom:1px solid #284454;color:#d8c48a}
+.hero{background:radial-gradient(circle at 50% 30%,#17333d 0,#09131a 52%,#050c11 100%)}
+.stage{background:radial-gradient(circle at 50% 44%,color-mix(in srgb,var(--accent) 16%,#14343c) 0,transparent 34%),radial-gradient(circle at 15% 20%,#1a3b27 0,transparent 25%),linear-gradient(180deg,#071017 0,#040b10 100%)}
+.stage:before{background:linear-gradient(105deg,transparent 17%,#75ffd116 17.4%,transparent 17.8%),linear-gradient(255deg,transparent 17%,#89d9ff16 17.4%,transparent 17.8%),repeating-linear-gradient(0deg,transparent 0 27px,#77ffb108 27px 28px),repeating-linear-gradient(90deg,transparent 0 27px,#94e8ff08 27px 28px);mask-image:linear-gradient(#000,transparent 92%)}
+.halo{border-color:#6df3b955;box-shadow:0 0 20px #52f0b233,inset 0 0 12px #6ad8ff22}.platform{border-color:#69f0a6;background:radial-gradient(ellipse,#123627,#091821 66%,#081118 67%,#1b4531 72%,#081017 76%);box-shadow:0 8px 0 #071017,0 9px 1px #58e4a4,0 0 25px #4fe6a862}.platform:after{border-color:var(--accent)}
+.nameplate{background:linear-gradient(90deg,#0f1c22,#1b3235,#0f1c22);border-color:#8ca56f}.hero-bottom{color:#b9ddcc}.preview{background:#263225;border-color:#798f52;color:#f0efb5}.reward{background:linear-gradient(150deg,#0b171d,#091118);border-color:#2a4451}.reward.earned{background:linear-gradient(150deg,#2f2b17,#131916)}
+.footer-panel,.warning,footer{background:linear-gradient(90deg,#081118,#0a151a);border-color:#234050}
+@media (min-width:1051px) and (min-height:650px){.stage .avatar-wrap{width:min(90%,700px)} #arsenalPanel{max-height:32%}}

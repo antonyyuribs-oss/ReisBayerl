@@ -1,6 +1,6 @@
 'use strict';
 (() => {
-const $ = id => document.getElementById(id), KEY='reis_bayerl_v1', VERSION=1;
+const $ = id => document.getElementById(id), KEY='reis_bayerl_v1', VERSION=1, ASSET_REV='1.2';
 const esc = value => String(value ?? '').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const pad = n=>String(n).padStart(2,'0'), uid=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2);
 const clone = x=>JSON.parse(JSON.stringify(x));
@@ -64,7 +64,7 @@ const localDate=()=>{const n=new Date();return `${n.getFullYear()}-${pad(n.getMo
 function weekDate(n){if(!data.project.start)return '';const x=new Date(data.project.start+'T12:00:00');x.setDate(x.getDate()+(n-1)*7);const y=new Date(x);y.setDate(y.getDate()+6);return `${x.toLocaleDateString('pt-BR')} — ${y.toLocaleDateString('pt-BR')}`;}
 function persist(){data.ui={person,week};try{localStorage.setItem(KEY,JSON.stringify(data));$('storageWarning').hidden=true;$('saveStatus').textContent='Salvo neste dispositivo · V1.1';return true;}catch(e){$('storageWarning').hidden=false;$('saveStatus').textContent='Não salvo · Exporte o backup';return false;}}
 function notify(s){if($('modal').open){$('modalMessage').textContent=s;$('modalMessage').hidden=false;return;}$('toast').textContent=s;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),3000);}
-function portrait(p){return p.avatar||`assets/${p.id}.webp`;}
+function portrait(p){return p.avatar||`assets/${p.id}.png?v=${ASSET_REV}`;}
 function gearIcon(type){const r=typeMap[type]||REWARD_TYPES[0];return `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${r[3]}" stroke="#d6e6eb" fill="#8ca7ba" fill-opacity=".53" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg>`;}
 function segments(n,color=''){return Array.from({length:data.project.duration},(_,i)=>`<i class="${i<n?'on':''}" ${i<n&&color?`style="background:${color}"`:''}></i>`).join('');}
 function choose(id){person=id;selectedArea=0;preview=null;stopUnlock();render();persist();}

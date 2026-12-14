@@ -1,6 +1,14 @@
+# CHANGELOG
+
+## V1.2
+- Corrigido carregamento dos avatares: ativos padrão migrados para PNG com cache-busting.
+- Restaurada a atmosfera visual espião/Matrix no fundo e nos painéis.
+- Mantida a estrutura desktop em tela cheia de 1920x1080.
+- Preservados os avatares aprovados e o sistema de evolução.
+
 # Changelog
 
-## 1.1 — Desktop em tela cheia
+## 1.2 — Desktop em tela cheia
 
 - Layout de largura total e altura da viewport para notebook e monitor, otimizado para 1920 × 1080.
 - Navegação lateral, avatar central ampliado, arsenal horizontal e planejamento à direita.

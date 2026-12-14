@@ -1,6 +1,16 @@
-# Reis Bayerl — Central familiar
+# Reis Bayerl — V1.2 Desktop Matrix
 
-Aplicação web estática para um ciclo familiar de transformação, com planejamento adaptativo, cinco perfis, identidade visual de ninjas e evolução por conquistas semanais. Versão 1.1 — Desktop.
+Versão desktop otimizada para 1920x1080, com visual de central de comando em estilo espião/Matrix e avatares 3D em PNG.
+
+## Correções desta versão
+- Avatares padrão usam arquivos PNG em `assets/`, com querystring de revisão para evitar cache antigo.
+- Fundo e painéis restaurados para a estética spy/Matrix solicitada.
+- Estrutura continua ocupando a tela toda do notebook/monitor.
+
+## Publicação
+Publique todo o conteúdo da pasta na raiz do repositório GitHub Pages.
+
+Aplicação web estática para um ciclo familiar de transformação, com planejamento adaptativo, cinco perfis, identidade visual de ninjas e evolução por conquistas semanais. Versão 1.2 — Desktop.
 
 ## Publicar no GitHub Pages
 
