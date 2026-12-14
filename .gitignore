@@ -1,0 +1,5 @@
+# Backups e resumos locais gerados pelo aplicativo — não publicar
+reis-bayerl-backup-*.json
+reis-bayerl-resumo-*.md
+.DS_Store
+Thumbs.db
